@@ -1,0 +1,5 @@
+# dsh-question-index bundle patch — inserts its row into the web plugin roster.
+# Install with:  dsh plugin --profile web add <path-to-this-directory>
+- insert:
+    - id: ui-question-index
+      name: dsh-question-index
